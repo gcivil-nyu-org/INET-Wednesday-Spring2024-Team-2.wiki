@@ -1,14 +1,17 @@
 # User Personas
 
-**Registered users** gain Enhanced Apartment Details, the ability to save favorite listings, and access to additional features like commute options. In future iterations, the platform is planned to support information on the proximity of public transportation such as metro or bus stops in the property details.
+**Registered users**:
+Registered users gain Enhanced Apartment Details, the ability to save favorite listings, and access to additional features like commute options. In future iterations, the platform is planned to support information on the proximity of public transportation such as metro or bus stops in the property details.
 
 Furthermore, users will be able to provide owner/broker details(email or phone) for each property, helping them connect with the relevant contact person. A filter is planned to be added  to enable users to sort listings based on broker fee options.
 
 Listing will include support for images/photos of properties, with a layout of the property displayed in the images to provide a comprehensive view. Users will be able to see the availability dates for each property, allowing for more informed decision-making during their search.
 
-**Landlords** will be able to submit a verification form for listing, and verified owners(needs to provide ownership certificate) will manage their listings, updating information, uploading images of the property, and specifying availability dates.
+**Landlords**:
+Landlords will be able to submit a verification form for listing, and verified owners(needs to provide ownership certificate) will manage their listings, updating information, uploading images of the property, and specifying availability dates.
 
-**Admins** will continue to oversee user accounts, flag inappropriate content, verify submissions, and ensure data accuracy. The addition of these planned features in future iterations will further enhance the overall user experience and functionality of RentWiseNYC beyond the current MVP.
+**Admins**:
+Admins will continue to oversee user accounts, flag inappropriate content, verify submissions, and ensure data accuracy. The addition of these planned features in future iterations will further enhance the overall user experience and functionality of RentWiseNYC beyond the current MVP.
 
 # Epics
 ### EPIC: Account SignUp/Login 
