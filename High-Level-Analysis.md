@@ -61,8 +61,8 @@ EPIC: Manage his favorites list - user
 
 
 EPIC: Post and manage his listings - landlord
-As a landlord, I want to post new listings with detailed descriptions, photos, price, amenities and availability dates to attract potential renters.
-As a landlord, I want to edit and update my listings to ensure all information is current and accurate.
-As a landlord, I want to post my contact information in the listing.
+- As a landlord, I want to post new listings with detailed descriptions, photos, price, amenities and availability dates to attract potential renters.
+- As a landlord, I want to edit and update my listings to ensure all information is current and accurate.
+- As a landlord, I want to post my contact information in the listing.
 
 
