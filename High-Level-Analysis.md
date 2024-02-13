@@ -12,53 +12,52 @@ Listing will include support for images/photos of properties, with a layout of t
 ## Epics
 EPIC: Account SignUp/Login 
 User:
-As a user, I want to be able to create an account by providing an nyu email and password.
-As a user, I want to be able to log into my account using my nyu email and password.
-As a user, I want to be able to reset my account via email if I forget my password.
+- As a user, I want to be able to create an account by providing an nyu email and password.
+- As a user, I want to be able to log into my account using my nyu email and password.
+- As a user, I want to be able to reset my account via email if I forget my password.
 
 Landlord:
-As a landlord, I want to sign up for a landlord account using email,password and document of ownership(verified manually by admin)
-As a landlord, once verified I want to log into my account using the email and password.
-As a landlord, I want to reset my account via email if I forget the password..
+- As a landlord, I want to sign up for a landlord account using email,password and document of ownership(verified manually by admin)
+- As a landlord, once verified I want to log into my account using the email and password.
+- As a landlord, I want to reset my account via email if I forget the password..
 
 Admin
-As an admin, I want to login using admin credentials and reset the password of my account via email.
+- As an admin, I want to login using admin credentials and reset the password of my account via email.
 
 
 EPIC: Profile Management 
-As a user, I want to be able to create, edit, and update my account profile.
-As a landlord, I want to be able to create, edit, and update my account profile
+- As a user, I want to be able to create, edit, and update my account profile.
+- As a landlord, I want to be able to create, edit, and update my account profile
 
 
 EPIC: User Management - Administrator
-As an administrator, I should be able to deactivate user accounts if the user breaks the terms of service
-As an administrator, I should be updated with comments, posts, or images that users or landlords have reported
-As an administrator, I should be able to delete or approve user-reported comments, posts, or images 
+- As an administrator, I should be able to deactivate user accounts if the user breaks the terms of service
+- As an administrator, I should be updated with comments, posts, or images that users or landlords have reported
+- As an administrator, I should be able to delete or approve user-reported comments, posts, or images 
 
 EPIC: Moderate listings - Administrator 
 
-As an administrator, I want to be able to remove listings that violate the platform's terms of service to maintain a trustworthy environment.
+- As an administrator, I want to be able to remove listings that violate the platform's terms of service to maintain a trustworthy environment.
 
 EPIC: User and Landlord authentication- Administrator
 
-As an administrator, I want to be able to automatically verify a user’s NYU email address using string or pattern matching.
-
-As an administrator, I want to review and verify documents submitted by landlords to confirm their ownership and authenticity.
-As an administrator, I want to approve verified landlords so they can start listing their properties on the platform.
-As an administrator, I want to have a mechanism to flag and follow up on landlords with questionable documentation for further verification.
+- As an administrator, I want to be able to automatically verify a user’s NYU email address using string or pattern matching.
+- As an administrator, I want to review and verify documents submitted by landlords to confirm their ownership and authenticity.
+- As an administrator, I want to approve verified landlords so they can start listing their properties on the platform.
+- As an administrator, I want to have a mechanism to flag and follow up on landlords with questionable documentation for further verification.
 
 
 EPIC: Search and Browse listings - user
 
-As a user, I want to search for listings based on location, price, and amenities to find apartments that match my needs.
-As a user, I want to browse listings on a map to visually identify available apartments in my desired areas.
-As a user, I want to browse listings as a list.
-As a user, I want to be able to filter the listings based on some criteria
+- As a user, I want to search for listings based on location, price, and amenities to find apartments that match my needs.
+- As a user, I want to browse listings on a map to visually identify available apartments in my desired areas.
+- As a user, I want to browse listings as a list.
+- As a user, I want to be able to filter the listings based on some criteria
 
 
 EPIC: Manage his favorites list - user
-As a user, I want to view my favorites list.
-As a user, I want to add or remove listings from my favorites list to easily access apartments I'm interested in.
+- As a user, I want to view my favorites list.
+- As a user, I want to add or remove listings from my favorites list to easily access apartments I'm interested in.
 
 
 EPIC: Post and manage his listings - landlord
