@@ -2,8 +2,8 @@
 ![Admin](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-2/assets/148021278/8d921e2c-7c86-464a-b213-d650ef9d5d08)
 # User Personas
 
-**Registered users**:  
-Registered users gain Enhanced Apartment Details, the ability to save favorite listings, and access to additional features like commute options. In future iterations, the platform is planned to support information on the proximity of public transportation such as metro or bus stops in the property details.
+**users**:  
+users can look into Apartment Details, the ability to save favorite listings, and access to additional features like commute options. In future iterations, the platform is planned to support information on the proximity of public transportation such as metro or bus stops in the property details.
 
 Furthermore, users will be able to provide owner/broker details(email or phone) for each property, helping them connect with the relevant contact person. A filter is planned to be added  to enable users to sort listings based on broker fee options.
 
