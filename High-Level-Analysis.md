@@ -1,3 +1,5 @@
+
+![Admin](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-2/assets/148021278/8d921e2c-7c86-464a-b213-d650ef9d5d08)
 # User Personas
 
 **Registered users**:  
