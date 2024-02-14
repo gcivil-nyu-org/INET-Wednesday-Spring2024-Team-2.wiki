@@ -68,4 +68,13 @@ Admin
 - As a landlord, I want to edit and update my listings to ensure all information is current and accurate.
 - As a landlord, I want to post my contact information in the listing.
 
+### Admin Activity Diagram:
+![Admin Activity Diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-2/assets/148021278/0ceceb51-11f3-42e6-958c-4d3293efdfcf)
 
+
+### Landlord Activity Diagram:
+![Landlord activity diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-2/assets/148021278/484103e4-fd03-41d9-a39e-f0e08c745d3a)
+
+
+###User Activity Diagram:
+![User Activity diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-2/assets/148021278/c8e345fb-f6da-4f4a-9726-142128756f54)
