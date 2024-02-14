@@ -76,5 +76,5 @@ Admin
 ![Landlord activity diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-2/assets/148021278/484103e4-fd03-41d9-a39e-f0e08c745d3a)
 
 
-###User Activity Diagram:
+### User Activity Diagram:
 ![User Activity diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-2/assets/148021278/c8e345fb-f6da-4f4a-9726-142128756f54)
